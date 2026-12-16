@@ -1,0 +1,104 @@
+{
+  "phase": "pre-load",
+  "timestamp": "2026-12-17T00:16:14+0530",
+  "checks": [
+    {
+      "name": "GET /api/health",
+      "passed": true,
+      "status": 200,
+      "latency_ms": 5.56,
+      "detail": ""
+    },
+    {
+      "name": "Unauthenticated GET /api/sessions/active rejected",
+      "passed": false,
+      "status": 404,
+      "latency_ms": 33.37,
+      "detail": ""
+    },
+    {
+      "name": "Host GET /api/sessions/active",
+      "passed": true,
+      "status": 200,
+      "latency_ms": 1213.02,
+      "detail": ""
+    },
+    {
+      "name": "Host GET /api/chat/token",
+      "passed": true,
+      "status": 200,
+      "latency_ms": 72.17,
+      "detail": ""
+    },
+    {
+      "name": "Host POST /api/sessions",
+      "passed": true,
+      "status": 201,
+      "latency_ms": 1301.84,
+      "detail": "id=6b22dc7e5a99cd256050d979"
+    },
+    {
+      "name": "GET /api/sessions/:id",
+      "passed": true,
+      "status": 200,
+      "latency_ms": 23.0,
+      "detail": ""
+    },
+    {
+      "name": "Host self-join rejected (400)",
+      "passed": true,
+      "status": 400,
+      "latency_ms": 27.25,
+      "detail": ""
+    },
+    {
+      "name": "Candidate POST /api/sessions/:id/join",
+      "passed": true,
+      "status": 200,
+      "latency_ms": 1538.72,
+      "detail": ""
+    },
+    {
+      "name": "Non-host end session rejected (403)",
+      "passed": true,
+      "status": 403,
+      "latency_ms": 37.37,
+      "detail": ""
+    },
+    {
+      "name": "Host POST /api/sessions/:id/end",
+      "passed": true,
+      "status": 200,
+      "latency_ms": 622.11,
+      "detail": ""
+    },
+    {
+      "name": "GET /api/sessions/my-recent contains ended session",
+      "passed": true,
+      "status": 200,
+      "latency_ms": 79.16,
+      "detail": ""
+    },
+    {
+      "name": "POST /api/code/execute (javascript)",
+      "passed": true,
+      "status": 200,
+      "latency_ms": 15061.55,
+      "detail": ""
+    },
+    {
+      "name": "POST /api/code/execute (python)",
+      "passed": false,
+      "status": 502,
+      "latency_ms": 713.87,
+      "detail": ""
+    },
+    {
+      "name": "POST /api/code/execute (java)",
+      "passed": true,
+      "status": 200,
+      "latency_ms": 14548.91,
+      "detail": ""
+    }
+  ]
+}

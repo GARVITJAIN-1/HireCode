@@ -1,0 +1,63 @@
+{
+  "host_connect_ms": 482,
+  "cand_connect_ms": 539,
+  "messages": [
+    {
+      "direction": "host->cand",
+      "seq": 1,
+      "delivery_ms": 459
+    },
+    {
+      "direction": "host->cand",
+      "seq": 2,
+      "delivery_ms": 535
+    },
+    {
+      "direction": "host->cand",
+      "seq": 3,
+      "delivery_ms": 437
+    },
+    {
+      "direction": "host->cand",
+      "seq": 4,
+      "delivery_ms": 592
+    },
+    {
+      "direction": "host->cand",
+      "seq": 5,
+      "delivery_ms": 537
+    },
+    {
+      "direction": "cand->host",
+      "seq": 1,
+      "delivery_ms": 516
+    },
+    {
+      "direction": "cand->host",
+      "seq": 2,
+      "delivery_ms": 538
+    },
+    {
+      "direction": "cand->host",
+      "seq": 3,
+      "delivery_ms": 513
+    },
+    {
+      "direction": "cand->host",
+      "seq": 4,
+      "delivery_ms": 534
+    },
+    {
+      "direction": "cand->host",
+      "seq": 5,
+      "delivery_ms": 447
+    }
+  ],
+  "summary": {
+    "count": 10,
+    "min_ms": 437,
+    "median_ms": 534,
+    "avg_ms": 510.8,
+    "max_ms": 592
+  }
+}

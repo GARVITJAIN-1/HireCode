@@ -1,0 +1,972 @@
+{
+  "timestamp": "2026-12-17T00:22:08+0530",
+  "languages": {
+    "javascript": {
+      "simple_success": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 200,
+            "latency_ms": 15035.69,
+            "response_bytes": 140,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "Hello, HireCode!",
+            "error_preview": ""
+          },
+          {
+            "iteration": 2,
+            "http_status": 200,
+            "latency_ms": 2467.61,
+            "response_bytes": 140,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "Hello, HireCode!",
+            "error_preview": ""
+          },
+          {
+            "iteration": 3,
+            "http_status": 200,
+            "latency_ms": 1507.15,
+            "response_bytes": 140,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "Hello, HireCode!",
+            "error_preview": ""
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 6336.82,
+          "min_ms": 1507.15,
+          "p50_ms": 2467.61,
+          "p95_ms": 2467.61,
+          "max_ms": 15035.69
+        },
+        "avg_response_bytes": 140,
+        "success_rate_pct": 100.0,
+        "failure_rate_pct": 0.0,
+        "timeout_rate_pct": 0.0
+      },
+      "arithmetic": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 200,
+            "latency_ms": 4105.33,
+            "response_bytes": 128,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "333383335000",
+            "error_preview": ""
+          },
+          {
+            "iteration": 2,
+            "http_status": 200,
+            "latency_ms": 1722.21,
+            "response_bytes": 128,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "333383335000",
+            "error_preview": ""
+          },
+          {
+            "iteration": 3,
+            "http_status": 200,
+            "latency_ms": 1875.43,
+            "response_bytes": 128,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "333383335000",
+            "error_preview": ""
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 2567.66,
+          "min_ms": 1722.21,
+          "p50_ms": 1875.43,
+          "p95_ms": 1875.43,
+          "max_ms": 4105.33
+        },
+        "avg_response_bytes": 128,
+        "success_rate_pct": 100.0,
+        "failure_rate_pct": 0.0,
+        "timeout_rate_pct": 0.0
+      },
+      "array_string": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 200,
+            "latency_ms": 2149.39,
+            "response_bytes": 146,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "[ 0, 1 ]\nedocerih",
+            "error_preview": ""
+          },
+          {
+            "iteration": 2,
+            "http_status": 200,
+            "latency_ms": 1660.37,
+            "response_bytes": 146,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "[ 0, 1 ]\nedocerih",
+            "error_preview": ""
+          },
+          {
+            "iteration": 3,
+            "http_status": 200,
+            "latency_ms": 1549.56,
+            "response_bytes": 146,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "[ 0, 1 ]\nedocerih",
+            "error_preview": ""
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 1786.44,
+          "min_ms": 1549.56,
+          "p50_ms": 1660.37,
+          "p95_ms": 1660.37,
+          "max_ms": 2149.39
+        },
+        "avg_response_bytes": 146,
+        "success_rate_pct": 100.0,
+        "failure_rate_pct": 0.0,
+        "timeout_rate_pct": 0.0
+      },
+      "syntax_or_compile_error": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 200,
+            "latency_ms": 2157.85,
+            "response_bytes": 1866,
+            "success_flag": false,
+            "timed_out": false,
+            "output_preview": "",
+            "error_preview": "/home/wandbox/prog.js:1\nconst x = ; console.log(x);\n          ^\n\nSyntaxError: Unexpected token ';'\n    at wrapSafe (node:internal/modules/cjs/loader:1378:20)\n  "
+          },
+          {
+            "iteration": 2,
+            "http_status": 200,
+            "latency_ms": 256.06,
+            "response_bytes": 153,
+            "success_flag": false,
+            "timed_out": false,
+            "output_preview": "",
+            "error_preview": "Unexpected token ';'"
+          },
+          {
+            "iteration": 3,
+            "http_status": 200,
+            "latency_ms": 201.53,
+            "response_bytes": 153,
+            "success_flag": false,
+            "timed_out": false,
+            "output_preview": "",
+            "error_preview": "Unexpected token ';'"
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 871.81,
+          "min_ms": 201.53,
+          "p50_ms": 256.06,
+          "p95_ms": 256.06,
+          "max_ms": 2157.85
+        },
+        "avg_response_bytes": 724,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 0.0
+      },
+      "runtime_error": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 200,
+            "latency_ms": 200.56,
+            "response_bytes": 174,
+            "success_flag": false,
+            "timed_out": false,
+            "output_preview": "",
+            "error_preview": "Intentional runtime failure"
+          },
+          {
+            "iteration": 2,
+            "http_status": 200,
+            "latency_ms": 303.3,
+            "response_bytes": 174,
+            "success_flag": false,
+            "timed_out": false,
+            "output_preview": "",
+            "error_preview": "Intentional runtime failure"
+          },
+          {
+            "iteration": 3,
+            "http_status": 200,
+            "latency_ms": 218.32,
+            "response_bytes": 174,
+            "success_flag": false,
+            "timed_out": false,
+            "output_preview": "",
+            "error_preview": "Intentional runtime failure"
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 240.73,
+          "min_ms": 200.56,
+          "p50_ms": 218.32,
+          "p95_ms": 218.32,
+          "max_ms": 303.3
+        },
+        "avg_response_bytes": 174,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 0.0
+      },
+      "large_input": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 200,
+            "latency_ms": 239.39,
+            "response_bytes": 131,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "0 996 4968105",
+            "error_preview": ""
+          },
+          {
+            "iteration": 2,
+            "http_status": 200,
+            "latency_ms": 471.06,
+            "response_bytes": 131,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "0 996 4968105",
+            "error_preview": ""
+          },
+          {
+            "iteration": 3,
+            "http_status": 200,
+            "latency_ms": 232.26,
+            "response_bytes": 131,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "0 996 4968105",
+            "error_preview": ""
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 314.24,
+          "min_ms": 232.26,
+          "p50_ms": 239.39,
+          "p95_ms": 239.39,
+          "max_ms": 471.06
+        },
+        "avg_response_bytes": 131,
+        "success_rate_pct": 100.0,
+        "failure_rate_pct": 0.0,
+        "timeout_rate_pct": 0.0
+      },
+      "timeout_or_limit": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 200,
+            "latency_ms": 4225.94,
+            "response_bytes": 210,
+            "success_flag": false,
+            "timed_out": false,
+            "output_preview": "",
+            "error_preview": "Script execution timed out after 4000ms"
+          }
+        ],
+        "latency_summary": {
+          "count": 1,
+          "avg_ms": 4225.94,
+          "min_ms": 4225.94,
+          "p50_ms": 4225.94,
+          "p95_ms": 4225.94,
+          "max_ms": 4225.94
+        },
+        "avg_response_bytes": 210,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 0.0
+      }
+    },
+    "python": {
+      "simple_success": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 206.78,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 240.6,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 502,
+            "latency_ms": 221.33,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 222.9,
+          "min_ms": 206.78,
+          "p50_ms": 221.33,
+          "p95_ms": 221.33,
+          "max_ms": 240.6
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      },
+      "arithmetic": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 202.81,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 210.76,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 502,
+            "latency_ms": 247.88,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 220.48,
+          "min_ms": 202.81,
+          "p50_ms": 210.76,
+          "p95_ms": 210.76,
+          "max_ms": 247.88
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      },
+      "array_string": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 213.15,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 196.98,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 502,
+            "latency_ms": 191.83,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 200.65,
+          "min_ms": 191.83,
+          "p50_ms": 196.98,
+          "p95_ms": 196.98,
+          "max_ms": 213.15
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      },
+      "syntax_or_compile_error": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 210.08,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 421.36,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 502,
+            "latency_ms": 192.3,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 274.58,
+          "min_ms": 192.3,
+          "p50_ms": 210.08,
+          "p95_ms": 210.08,
+          "max_ms": 421.36
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      },
+      "runtime_error": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 210.29,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 219.61,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 502,
+            "latency_ms": 197.43,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 209.11,
+          "min_ms": 197.43,
+          "p50_ms": 210.29,
+          "p95_ms": 210.29,
+          "max_ms": 219.61
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      },
+      "large_input": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 191.18,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 214.87,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 502,
+            "latency_ms": 221.11,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 209.05,
+          "min_ms": 191.18,
+          "p50_ms": 214.87,
+          "p95_ms": 214.87,
+          "max_ms": 221.11
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      },
+      "timeout_or_limit": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 198.39,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 1,
+          "avg_ms": 198.39,
+          "min_ms": 198.39,
+          "p50_ms": 198.39,
+          "p95_ms": 198.39,
+          "max_ms": 198.39
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      }
+    },
+    "java": {
+      "simple_success": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 199.78,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 884.97,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 502,
+            "latency_ms": 193.94,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 426.23,
+          "min_ms": 193.94,
+          "p50_ms": 199.78,
+          "p95_ms": 199.78,
+          "max_ms": 884.97
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      },
+      "arithmetic": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 200.48,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 247.87,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 502,
+            "latency_ms": 209.23,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 219.19,
+          "min_ms": 200.48,
+          "p50_ms": 209.23,
+          "p95_ms": 209.23,
+          "max_ms": 247.87
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      },
+      "array_string": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 290.84,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 215.81,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 502,
+            "latency_ms": 194.97,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 233.87,
+          "min_ms": 194.97,
+          "p50_ms": 215.81,
+          "p95_ms": 215.81,
+          "max_ms": 290.84
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      },
+      "syntax_or_compile_error": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 201.58,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 374.12,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 502,
+            "latency_ms": 504.81,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 360.17,
+          "min_ms": 201.58,
+          "p50_ms": 374.12,
+          "p95_ms": 374.12,
+          "max_ms": 504.81
+        },
+        "avg_response_bytes": 91,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      },
+      "runtime_error": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 502,
+            "latency_ms": 968.29,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 2,
+            "http_status": 502,
+            "latency_ms": 229.79,
+            "response_bytes": 91,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Remote compilation service returned an error. Please try again."
+          },
+          {
+            "iteration": 3,
+            "http_status": 200,
+            "latency_ms": 12426.08,
+            "response_bytes": 399,
+            "success_flag": false,
+            "timed_out": false,
+            "output_preview": "",
+            "error_preview": "Exception in thread \"main\" java.lang.ArithmeticException: / by zero\n\tat Solution.main(prog.java:1)"
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 4541.39,
+          "min_ms": 229.79,
+          "p50_ms": 968.29,
+          "p95_ms": 968.29,
+          "max_ms": 12426.08
+        },
+        "avg_response_bytes": 193.7,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 66.7
+      },
+      "large_input": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 200,
+            "latency_ms": 4299.95,
+            "response_bytes": 131,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "0 996 4968105",
+            "error_preview": ""
+          },
+          {
+            "iteration": 2,
+            "http_status": 200,
+            "latency_ms": 3323.18,
+            "response_bytes": 131,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "0 996 4968105",
+            "error_preview": ""
+          },
+          {
+            "iteration": 3,
+            "http_status": 200,
+            "latency_ms": 5440.02,
+            "response_bytes": 131,
+            "success_flag": true,
+            "timed_out": false,
+            "output_preview": "0 996 4968105",
+            "error_preview": ""
+          }
+        ],
+        "latency_summary": {
+          "count": 3,
+          "avg_ms": 4354.38,
+          "min_ms": 3323.18,
+          "p50_ms": 4299.95,
+          "p95_ms": 4299.95,
+          "max_ms": 5440.02
+        },
+        "avg_response_bytes": 131,
+        "success_rate_pct": 100.0,
+        "failure_rate_pct": 0.0,
+        "timeout_rate_pct": 0.0
+      },
+      "timeout_or_limit": {
+        "runs": [
+          {
+            "iteration": 1,
+            "http_status": 503,
+            "latency_ms": 15011.37,
+            "response_bytes": 189,
+            "success_flag": false,
+            "timed_out": true,
+            "output_preview": "",
+            "error_preview": "Code execution service error: This operation was aborted"
+          }
+        ],
+        "latency_summary": {
+          "count": 1,
+          "avg_ms": 15011.37,
+          "min_ms": 15011.37,
+          "p50_ms": 15011.37,
+          "p95_ms": 15011.37,
+          "max_ms": 15011.37
+        },
+        "avg_response_bytes": 189,
+        "success_rate_pct": 0.0,
+        "failure_rate_pct": 100.0,
+        "timeout_rate_pct": 100.0
+      }
+    }
+  },
+  "wandbox_vs_backend": {
+    "javascript": {
+      "direct_wandbox_ms": [
+        6578.3,
+        2750.26,
+        2567.64
+      ],
+      "hirecode_backend_ms": [
+        3390.73,
+        2236.31,
+        1879.6
+      ],
+      "direct_median_ms": 2750.26,
+      "backend_median_ms": 2236.31,
+      "estimated_overhead_ms": -513.95
+    },
+    "python": {
+      "direct_wandbox_ms": [
+        905.99,
+        1613.68,
+        925.84
+      ],
+      "hirecode_backend_ms": [
+        215.36,
+        218.75,
+        204.49
+      ],
+      "direct_median_ms": 925.84,
+      "backend_median_ms": 215.36,
+      "estimated_overhead_ms": -710.48
+    },
+    "java": {
+      "direct_wandbox_ms": [
+        5429.37,
+        16188.4,
+        7774.63
+      ],
+      "hirecode_backend_ms": [
+        15042.59,
+        15032.33,
+        7141.73
+      ],
+      "direct_median_ms": 7774.63,
+      "backend_median_ms": 15032.33,
+      "estimated_overhead_ms": 7257.7
+    }
+  },
+  "validation_overhead": {
+    "count": 10,
+    "avg_ms": 26.65,
+    "min_ms": 3.86,
+    "p50_ms": 29.25,
+    "p95_ms": 31.2,
+    "max_ms": 84.41
+  }
+}

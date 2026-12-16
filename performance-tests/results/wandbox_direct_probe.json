@@ -1,0 +1,82 @@
+{
+  "javascript": [
+    {
+      "status": 200,
+      "ok": true,
+      "ms": 1987,
+      "preview": "{\"status\":\"0\",\"signal\":\"\",\"compiler_output\":\"\",\"compiler_error\":\"\",\"compiler_message\":\"\",\"program_output\":\"Hello, HireCo"
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "ms": 1151,
+      "preview": "{\"status\":\"0\",\"signal\":\"\",\"compiler_output\":\"\",\"compiler_error\":\"\",\"compiler_message\":\"\",\"program_output\":\"Hello, HireCo"
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "ms": 1221,
+      "preview": "{\"status\":\"0\",\"signal\":\"\",\"compiler_output\":\"\",\"compiler_error\":\"\",\"compiler_message\":\"\",\"program_output\":\"Hello, HireCo"
+    }
+  ],
+  "python_configured": [
+    {
+      "status": 500,
+      "ok": false,
+      "ms": 283,
+      "preview": "Error: Unknown compiler"
+    },
+    {
+      "status": 500,
+      "ok": false,
+      "ms": 206,
+      "preview": "Error: Unknown compiler"
+    },
+    {
+      "status": 500,
+      "ok": false,
+      "ms": 207,
+      "preview": "Error: Unknown compiler"
+    }
+  ],
+  "python_available_3_12_16": [
+    {
+      "status": 200,
+      "ok": true,
+      "ms": 2574,
+      "preview": "{\"status\":\"0\",\"signal\":\"\",\"compiler_output\":\"\",\"compiler_error\":\"\",\"compiler_message\":\"\",\"program_output\":\"Hello, HireCo"
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "ms": 1632,
+      "preview": "{\"status\":\"0\",\"signal\":\"\",\"compiler_output\":\"\",\"compiler_error\":\"\",\"compiler_message\":\"\",\"program_output\":\"Hello, HireCo"
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "ms": 2116,
+      "preview": "{\"status\":\"0\",\"signal\":\"\",\"compiler_output\":\"\",\"compiler_error\":\"\",\"compiler_message\":\"\",\"program_output\":\"Hello, HireCo"
+    }
+  ],
+  "java": [
+    {
+      "status": 429,
+      "ok": false,
+      "ms": 198,
+      "preview": "Error: Too many requests"
+    },
+    {
+      "status": 429,
+      "ok": false,
+      "ms": 186,
+      "preview": "Error: Too many requests"
+    },
+    {
+      "status": 429,
+      "ok": false,
+      "ms": 202,
+      "preview": "Error: Too many requests"
+    }
+  ]
+}

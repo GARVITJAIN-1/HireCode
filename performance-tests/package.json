@@ -1,0 +1,12 @@
+{
+  "name": "hirecode-performance-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone performance testing, benchmarking, and smoke test suite for HireCode",
+  "dependencies": {
+    "chrome-launcher": "^1.2.3",
+    "lighthouse": "^12.8.2",
+    "playwright": "^1.66.0"
+  }
+}

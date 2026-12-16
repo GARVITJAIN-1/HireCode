@@ -1,0 +1,19 @@
+Connectoed to MongoDB 127.0.0.1
+server is running on port: 3000
+Attention: Clerk collects telemetry data from its SDKs when connected to development instances.
+The data collected is used to inform Clerk's product roadmap.
+To learn more, including how to opt-out from the telemetry program, visit: https://clerk.com/docs/telemetry.
+
+Clerk - DEPRECATION WARNING: "requireAuth" is deprecated and will be removed in the next major release.
+Use `clerkMiddleware()` with `getAuth()` instead. `requireAuth` will be removed in the next major version.
+Stream user upserted successfully: {
+  id: 'user_3NZJA0Rsy98FMEdOXMWvUwb9dsW',
+  name: 'Perf Smoke_host',
+  image: 'https://img.clerk.com/eyJ0eXBlIjoiZGVmYXVsdCIsImlpZCI6Imluc18zRXJpZ0Y2VFRlWFFNMWxxaXFwdGtpa3h3NEgiLCJyaWQiOiJ1c2VyXzNOWkpBMFJzeTk4Rk1FZE9YTVd2VXdiOWRzVyIsImluaXRpYWxzIjoiUFMifQ'
+}
+Stream user upserted successfully: {
+  id: 'user_3NZJA7mA3IqjnRUXlBaYSMCSzyf',
+  name: 'Perf Smoke_cand',
+  image: 'https://img.clerk.com/eyJ0eXBlIjoiZGVmYXVsdCIsImlpZCI6Imluc18zRXJpZ0Y2VFRlWFFNMWxxaXFwdGtpa3h3NEgiLCJyaWQiOiJ1c2VyXzNOWkpBN21BM0lxam5SVVhsQmFZU01DU3p5ZiIsImluaXRpYWxzIjoiUFMifQ'
+}
+Wandbox execution failed or timed out: This operation was aborted
